@@ -1,0 +1,1 @@
+Ist das hier besser als in notion?
